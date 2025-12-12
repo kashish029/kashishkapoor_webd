@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - BookNest</title>
+
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* GLOBAL THEME (MATCHED EXACTLY) */
+        body {
+            font-family: "Poppins", Arial, sans-serif;
+            background: #eef2f7;
+            color: #2c3e50;
+        }
+
+        /* NAVBAR (EXACT COPY) */
+        .navbar {
+            width: 100%;
+            background: #1f2a36;
+            padding: 12px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .navbar .logo {
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .navbar .links {
+            padding-right: 60px;
+        }
+
+        .navbar .links a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #dcdcdc;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .navbar .links a:hover {
+            color: #ffffff;
+        }
+
+        /* HERO SECTION (MATCHED) */
+        .hero {
+            width: 100%;
+            padding: 70px 20px;
+            background: linear-gradient(135deg, #8e44ad, #3498db);
+            text-align: center;
+            color: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 650px;
+            margin: auto;
+            opacity: 0.9;
+        }
+
+        /* CONTENT BOXES (MATCHED WITH FORM/REVIEWS STYLE) */
+        .content {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        .section-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 26px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">BookNest</div>
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="contactus.html">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>About BookNest</h1>
+        <p>Learn more about our mission, purpose, and how this platform helps book lovers connect.</p>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="content">
+
+        <div class="section-box">
+            <h2>Our Mission</h2>
+            <p>
+                Welcome to <b>BookNest</b> — a growing platform created for book lovers
+                to explore, read, and share reviews across all genres.
+            </p>
+            <p>
+                Our mission is to build a friendly community where readers can discover new books,
+                express their opinions, and help others choose their next great read.
+            </p>
+        </div>
+
+        <div class="section-box">
+            <h2>How BookNest Works</h2>
+            <p>Our platform is simple, modern, and easy to explore:</p>
+            <ul>
+                <li>Browse reviews across multiple genres.</li>
+                <li>Post your own review using a clean and easy interface.</li>
+                <li>Rate books using a built-in star rating system.</li>
+                <li>Search books and filter reviews based on your interests.</li>
+            </ul>
+        </div>
+
+        <div class="section-box">
+            <h2>Contact Us</h2>
+            <p>Have questions, feedback, or suggestions?</p>
+            <p><a href="contactus.html" style="color:#3498db; font-weight:bold;">Click here to reach us</a></p>
+        </div>
+
+    </div>
+</body>
+</html>
+

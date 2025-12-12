@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>BookNest</title>
+
+  <style>
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background: #eef2f7;
+      color: #2c3e50;
+    }
+
+    /*NAVBAR*/
+    .navbar {
+      width: 100%;
+      background: #1f2a36;
+      padding: 12px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    
+      top: 0;
+      z-index: 10;
+    }
+
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .navbar .links {
+      padding-right: 60px;
+    }
+
+    .navbar .links a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: #dcdcdc;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .navbar .links a:hover {
+      color: #ffffff;
+    }
+
+
+    
+    .hero {
+      width: 100%;
+      padding: 70px 20px;
+      background: linear-gradient(135deg, #8e44ad, #3498db);
+      text-align: center;
+      color: white;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 650px;
+      margin: auto;
+      opacity: 0.9;
+    }
+
+    /*HEADER*/
+    header {
+      background: linear-gradient(135deg, #2c3e50, #34495e);
+      padding: 25px 0;
+      text-align: center;
+      color: white;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      letter-spacing: 1px;
+    }
+
+    h2 {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 26px;
+    }
+
+    /*GENRE BUTTONS*/
+    .genres {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 20px auto;
+      padding: 0 10px;
+    }
+
+    .genre {
+      padding: 10px 18px;
+      background: #3498db;
+      color: white;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 14px;
+    }
+
+    .genre:hover {
+      background: #1f78b4;
+      transform: translateY(-3px);
+    }
+
+    /*FORM*/
+    .form-box {
+      background: white;
+      width: 90%;
+      max-width: 550px;
+      margin: 25px auto;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-box input,
+    .form-box select,
+    .form-box textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0 15px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .form-box button {
+      width: 100%;
+      padding: 12px;
+      background: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .form-box button:hover {
+      background: #1e8449;
+    }
+
+    /*STAR RATING*/
+    .rating span {
+      font-size: 27px;
+      cursor: pointer;
+      color: #ccc;
+      transition: 0.2s;
+    }
+
+    .rating span.active {
+      color: #f1c40f;
+    }
+
+    /*REVIEWS*/
+    #reviewList {
+      max-width: 650px;
+      margin: 0 auto 50px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      padding: 0 10px;
+    }
+
+    .review-card {
+      background: white;
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .review-card h3 {
+      margin: 0;
+      color: #2c3e50;
+    }
+
+    .review-card .stars {
+      margin: 5px 0 8px;
+      color: #f1c40f;
+    }
+
+    .review-card p {
+      margin: 5px 0;
+      line-height: 1.5;
+    }
+
+    .review-card small {
+      color: #7f8c8d;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo">BookNest</div>
+    <div class="links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contactus.html">Contact Us</a>
+    </div>
+  </div>
+  ==<div class="hero">
+    <h1>Discover. Review. Share.</h1>
+    <p>Your one-stop place to explore book reviews, share your own opinions, and find your next favourite read.</p>
+  </div>
+
+  <header>
+    <h1>BookNest</h1>
+  </header>
+ <h2>Browse by Genre</h2>
+  <div class="genres">
+    <div class="genre" data-genre="Fiction">Fiction</div>
+    <div class="genre" data-genre="Mystery">Mystery</div>
+    <div class="genre" data-genre="Fantasy">Fantasy</div>
+    <div class="genre" data-genre="Sci-Fi">Sci-Fi</div>
+    <div class="genre" data-genre="Romcom">Romcom</div>
+    <div class="genre" data-genre="All">All</div>
+  </div>
+  <h2>Add Your Review</h2>
+  <div class="form-box">
+    <form id="reviewForm">
+      <input type="text" id="title" placeholder="Book Title" required>
+      <input type="text" id="author" placeholder="Author" required>
+
+      <select id="genre" required>
+        <option value="">Select Genre</option>
+        <option>Fiction</option>
+        <option>Mystery</option>
+        <option>Fantasy</option>
+        <option>Sci-Fi</option>
+        <option>Romcom</option>
+      </select>
+      <label><b>Rating:</b></label>
+      <div class="rating" id="ratingStars">
+        <span data-star="1">★</span>
+        <span data-star="2">★</span>
+        <span data-star="3">★</span>
+        <span data-star="4">★</span>
+        <span data-star="5">★</span>
+      </div>
+
+      <textarea id="reviewText" placeholder="Write your review..." rows="5" required></textarea>
+      <button type="submit">Post Review</button>
+    </form>
+  </div>
+  <h2>See Reviews</h2>
+  <div id="reviewList"></div>
+
+  <script>
+    let stars = document.querySelectorAll("#ratingStars span");
+    let selectedRating = 0;
+
+    stars.forEach(star => {
+      star.addEventListener("click", () => {
+        selectedRating = star.getAttribute("data-star");
+        stars.forEach(s => s.classList.remove("active"));
+        for (let i = 0; i < selectedRating; i++) {
+          stars[i].classList.add("active");
+        }
+      });
+    });
+
+    const reviewList = document.getElementById("reviewList");
+
+    document.getElementById("reviewForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (selectedRating === 0) {
+        alert("Please select a rating!");
+        return;
+      }
+
+      const title = document.getElementById("title").value;
+      const author = document.getElementById("author").value;
+      const genre = document.getElementById("genre").value;
+      const text = document.getElementById("reviewText").value;
+
+      const card = document.createElement("div");
+      card.classList.add("review-card");
+      card.dataset.genre = genre;
+
+      card.innerHTML = `
+      <h3>${title} <span style="font-size:14px; color:#555;">by ${author}</span></h3>
+      <div class="stars">${"★".repeat(selectedRating)}${"☆".repeat(5 - selectedRating)}</div>
+      <p>${text}</p>
+      <small><b>Genre:</b> ${genre}</small>
+    `;
+
+      reviewList.appendChild(card);
+
+      this.reset();
+      stars.forEach(s => s.classList.remove("active"));
+      selectedRating = 0;
+    });
+
+    const genreButtons = document.querySelectorAll(".genre");
+    genreButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const selected = btn.dataset.genre;
+        const cards = document.querySelectorAll(".review-card");
+
+        cards.forEach(card => {
+          if (selected === "All" || card.dataset.genre === selected) {
+            card.style.display = "block";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+
+</html>
